@@ -238,6 +238,8 @@ platform_do_upgrade() {
 	glinet,gl-axt1800|\
 	netgear,rbr350|\
 	netgear,rbs350|\
+	cmiot,ax18|\
+	zn,m2|\
 	netgear,wax214)
 		nand_do_upgrade "$1"
 		;;
